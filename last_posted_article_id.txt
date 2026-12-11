@@ -1,3 +1,4 @@
+/en-us/article/deep-freeze-realms
 /en-us/article/dreamworks-animations-shrek-dlc
 /en-us/article/minecraft-26-4-1-release-candidate-1
 /en-us/article/mouse-mode-minecraft-nintendo-switch-2
@@ -7,4 +8,3 @@
 /en-us/article/deep-freeze-official-release-date
 /en-us/article/minecraft-stairs
 /en-us/article/minecraft-26-4-release-candidate-1
-/en-us/article/zoglin
