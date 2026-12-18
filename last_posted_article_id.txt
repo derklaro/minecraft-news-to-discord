@@ -1,3 +1,4 @@
+/en-us/article/minecraft-dungeons-now-available-on-ios
 /en-us/article/new-years-sale-2026
 /en-us/article/farm-it
 /en-us/article/minecraft-java-edition-26-4-1
@@ -7,4 +8,3 @@
 /en-us/article/minecraft-26-4-1-release-candidate-2
 /en-us/article/deep-freeze-realms
 /en-us/article/dreamworks-animations-shrek-dlc
-/en-us/article/minecraft-26-4-1-release-candidate-1
